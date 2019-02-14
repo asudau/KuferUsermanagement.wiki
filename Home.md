@@ -5,3 +5,5 @@ HOWTO: Kuferschnittstelle einrichten
 * Models hinzufügen
 * tabellen prüfen (falls die vorher schon da waren fehlt die spalte claimed)
 * datentyp der kuferids prüfen
+* /lib/classes/StudipSemTree.class.php line 296 auskommentieren
+
